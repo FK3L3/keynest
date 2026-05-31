@@ -1,0 +1,54 @@
+.zone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 48px 32px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+  user-select: none;
+}
+
+.zone:hover:not(.disabled) {
+  border-color: var(--accent);
+  background: rgba(108, 99, 255, 0.06);
+}
+
+.zone:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.over {
+  border-color: var(--accent);
+  background: rgba(108, 99, 255, 0.1);
+}
+
+.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.icon {
+  font-size: 3rem;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.primary {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.secondary {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.error {
+  margin-top: 12px;
+  color: var(--error);
+  font-size: 0.875rem;
+  font-weight: 500;
+}

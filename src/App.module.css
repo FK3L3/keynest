@@ -1,0 +1,138 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+.header {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.headerInner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logoIcon { font-size: 1.5rem; }
+
+.logoText {
+  font-size: 1.4rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: var(--muted);
+  flex: 1;
+}
+
+.resetBtn {
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: opacity 0.15s;
+}
+.resetBtn:hover { opacity: 0.85; }
+
+/* ── Main ────────────────────────────────────────────────────────────────── */
+.main {
+  flex: 1;
+  padding: 40px 24px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.analyzeAnother {
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+.analyzeAnother:hover { opacity: 1; }
+
+/* ── Error box ───────────────────────────────────────────────────────────── */
+.errorBox {
+  background: rgba(245, 101, 101, 0.1);
+  border: 1px solid var(--error);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text);
+}
+
+.errorBox strong {
+  color: var(--error);
+}
+
+.errorBox p {
+  font-size: 0.875rem;
+  color: var(--muted);
+  word-break: break-word;
+}
+
+.retryBtn {
+  align-self: flex-start;
+  background: var(--error);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-top: 4px;
+  transition: opacity 0.15s;
+}
+.retryBtn:hover { opacity: 0.85; }
+
+/* ── Hint ────────────────────────────────────────────────────────────────── */
+.hint {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hint strong { color: var(--accent2); }
+
+/* ── FAQ wrapper ─────────────────────────────────────────────────────────── */
+.faqWrap {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: 0 24px;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────────────── */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 16px 24px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KeyNest — Browser Audio Analysis</title>
+
+    <!--
+      Load Essentia WASM synchronously before the React app so that
+      window.EssentiaWASM is available (with its .ready Promise) when the
+      React bundle executes.  Both files are served from public/ at the same
+      path, so Emscripten's locateFile() resolves the .wasm correctly.
+    -->
+    <!--suppress ViteWarning: must be classic (not module) so Emscripten's
+        document.currentScript.src resolves the sibling .wasm file correctly -->
+    <script src="./essentia-wasm.web.js" data-essentia-wasm></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/main.jsx"></script>
+  </body>
+</html>
